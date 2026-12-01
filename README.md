@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sahajsrivastava044-spec/My-leetcode-question/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0283-move-zeroes](https://github.com/sahajsrivastava044-spec/My-leetcode-question/tree/master/0283-move-zeroes) |
 | [0704-binary-search](https://github.com/sahajsrivastava044-spec/My-leetcode-question/tree/master/0704-binary-search) |
 ## Dynamic Programming
 |  |
@@ -24,4 +25,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0206-reverse-linked-list](https://github.com/sahajsrivastava044-spec/My-leetcode-question/tree/master/0206-reverse-linked-list) |
+## Two Pointers
+|  |
+| ------- |
+| [0283-move-zeroes](https://github.com/sahajsrivastava044-spec/My-leetcode-question/tree/master/0283-move-zeroes) |
 <!---LeetCode Topics End-->
