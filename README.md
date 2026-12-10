@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0015-3sum](https://github.com/sahajsrivastava044-spec/My-leetcode-question/tree/master/0015-3sum) |
 | [0088-merge-sorted-array](https://github.com/sahajsrivastava044-spec/My-leetcode-question/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sahajsrivastava044-spec/My-leetcode-question/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0135-candy](https://github.com/sahajsrivastava044-spec/My-leetcode-question/tree/master/0135-candy) |
@@ -31,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/sahajsrivastava044-spec/My-leetcode-question/tree/master/0015-3sum) |
 | [0088-merge-sorted-array](https://github.com/sahajsrivastava044-spec/My-leetcode-question/tree/master/0088-merge-sorted-array) |
 | [0283-move-zeroes](https://github.com/sahajsrivastava044-spec/My-leetcode-question/tree/master/0283-move-zeroes) |
 ## Hash Table
@@ -40,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/sahajsrivastava044-spec/My-leetcode-question/tree/master/0015-3sum) |
 | [0088-merge-sorted-array](https://github.com/sahajsrivastava044-spec/My-leetcode-question/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/sahajsrivastava044-spec/My-leetcode-question/tree/master/0217-contains-duplicate) |
 ## Greedy
