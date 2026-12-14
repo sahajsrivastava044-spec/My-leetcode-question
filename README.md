@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/sahajsrivastava044-spec/My-leetcode-question/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/sahajsrivastava044-spec/My-leetcode-question/tree/master/0015-3sum) |
 | [0088-merge-sorted-array](https://github.com/sahajsrivastava044-spec/My-leetcode-question/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sahajsrivastava044-spec/My-leetcode-question/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/sahajsrivastava044-spec/My-leetcode-question/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/sahajsrivastava044-spec/My-leetcode-question/tree/master/0015-3sum) |
 | [0088-merge-sorted-array](https://github.com/sahajsrivastava044-spec/My-leetcode-question/tree/master/0088-merge-sorted-array) |
 | [0283-move-zeroes](https://github.com/sahajsrivastava044-spec/My-leetcode-question/tree/master/0283-move-zeroes) |
@@ -48,5 +50,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/sahajsrivastava044-spec/My-leetcode-question/tree/master/0011-container-with-most-water) |
 | [0135-candy](https://github.com/sahajsrivastava044-spec/My-leetcode-question/tree/master/0135-candy) |
 <!---LeetCode Topics End-->
